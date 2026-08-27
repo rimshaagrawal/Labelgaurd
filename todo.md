@@ -14,4 +14,4 @@
 - [x] Confirm the assisted scan UI's prefill-ready and manual-review fallback states remain clear after the live verification.
 - [x] Confirm the user's GitHub account and destination repository for the export.
 - [x] Save the latest Gemini-enabled project checkpoint for GitHub export.
-- [ ] Export the project code to the approved GitHub repository and confirm the outcome.
+- [x] Export the project code to the approved GitHub repository and confirm the outcome.
